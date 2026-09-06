@@ -22,6 +22,7 @@
 
 - [Midnight Calculator](https://haswelldev.github.io/midnight/) — Converts your current in-game time into real-world timestamps showing exactly when in-game midnight (00:00) will occur throughout a chosen day. ([Source](https://github.com/haswelldev/midnight))
 - [Shared Timer](https://knix.ovh/) — Shared real-time countdown. Open a room URL, share it with others, and everyone sees the same timer state — perfect for Destro-relog coordination. ([Source](https://github.com/ChocoWhoopies/web-timer))
+- [L2 Calendar](https://l2calendar.com) — Track upcoming and past Lineage 2 private server openings by chronicle (Interlude, High Five, Classic, Essence). Multilingual (EN/ES/PT/RU) with calendar view, server submission and a [public JSON API](https://l2calendar.com/api/servers?lang=en).
 
 ## Bots
 
